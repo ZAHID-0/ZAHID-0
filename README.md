@@ -1,8 +1,3 @@
-<!--
-Profile README concept for ZAHID-0.
-Visual direction: warm, modern, and product-focused. Add a custom banner only after choosing a visual theme.
--->
-
 <h1 align="center">Abdellah Zahid</h1>
 <p align="center">
   <strong>Full-Stack Web Developer</strong><br />
