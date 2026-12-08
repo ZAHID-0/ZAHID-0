@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="330" viewBox="0 0 1200 330" role="img" aria-labelledby="title desc">
+  <title id="title">Abdellah Zahid — Full-Stack Developer</title>
+  <desc id="desc">A colorful RPG-inspired developer profile banner with a deep indigo field, violet and teal accents, and project-system motifs.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#10152f"/>
+      <stop offset="0.58" stop-color="#24235a"/>
+      <stop offset="1" stop-color="#103d4b"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#a78bfa"/>
+      <stop offset="0.52" stop-color="#5eead4"/>
+      <stop offset="1" stop-color="#fbbf24"/>
+    </linearGradient>
+    <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse">
+      <path d="M28 0H0V28" fill="none" stroke="#b8c6ff" stroke-opacity=".075" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="330" rx="28" fill="url(#bg)"/>
+  <rect width="1200" height="330" rx="28" fill="url(#grid)"/>
+  <path d="M0 298C230 255 360 340 600 282s390-40 600 6v42H0z" fill="#0b1227" fill-opacity=".54"/>
+  <rect x="44" y="38" width="7" height="252" rx="4" fill="url(#accent)"/>
+  <text x="82" y="78" fill="#c4b5fd" font-family="Segoe UI,Arial,sans-serif" font-size="15" font-weight="700" letter-spacing="4">PLAYER PROFILE  /  FULL-STACK BUILD</text>
+  <text x="78" y="158" fill="#fff" font-family="Segoe UI,Arial,sans-serif" font-size="55" font-weight="800" letter-spacing="-1">Abdellah Zahid</text>
+  <text x="82" y="202" fill="#dbeafe" font-family="Segoe UI,Arial,sans-serif" font-size="21" font-weight="600">Full-Stack Web Developer</text>
+  <text x="82" y="243" fill="#a5f3fc" font-family="Segoe UI,Arial,sans-serif" font-size="16" font-weight="600" letter-spacing="1">FRONTEND  ·  NODE.JS  ·  PRODUCT SYSTEMS</text>
+  <g transform="translate(834 66)">
+    <rect width="310" height="204" rx="22" fill="#11182d" fill-opacity=".78" stroke="#96a6dc" stroke-opacity=".35"/>
+    <text x="26" y="39" fill="#fbbf24" font-family="Segoe UI,Arial,sans-serif" font-size="13" font-weight="800" letter-spacing="3">CURRENT LOADOUT</text>
+    <g font-family="Segoe UI,Arial,sans-serif" font-size="17" font-weight="700">
+      <rect x="24" y="61" width="11" height="11" rx="3" fill="#a78bfa"/><text x="48" y="72" fill="#f3f4f6">React + TypeScript</text>
+      <rect x="24" y="96" width="11" height="11" rx="3" fill="#5eead4"/><text x="48" y="107" fill="#f3f4f6">Node.js + APIs</text>
+      <rect x="24" y="131" width="11" height="11" rx="3" fill="#fbbf24"/><text x="48" y="142" fill="#f3f4f6">Laravel learning quest</text>
+      <rect x="24" y="166" width="11" height="11" rx="3" fill="#fb7185"/><text x="48" y="177" fill="#f3f4f6">Python projects</text>
+    </g>
+  </g>
+  <g fill="url(#accent)">
+    <path d="M744 49l7 15 16 2-12 10 3 16-14-8-14 8 3-16-12-10 16-2z"/>
+    <path d="M1110 286l4 9 10 1-7 6 2 10-9-5-8 5 2-10-8-6 10-1z"/>
+    <rect x="778" y="265" width="8" height="8" rx="2"/><rect x="798" y="281" width="5" height="5" rx="1"/>
+  </g>
+  <path d="M704 116h74m-37-37v74" stroke="#5eead4" stroke-opacity=".58" stroke-width="2"/>
+  <circle cx="741" cy="116" r="5" fill="#fbbf24"/>
+</svg>
